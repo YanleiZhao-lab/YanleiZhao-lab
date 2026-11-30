@@ -113,11 +113,11 @@ I am a hands-on full-stack engineer building practical tools across NVH analysis
 ## ⚡ Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-- ⬆️ [YanleiZhao-lab/ai-new-hub](https://github.com/YanleiZhao-lab/ai-new-hub): Pushed 0 commits
-- ⬆️ [YanleiZhao-lab/nvh-blog](https://github.com/YanleiZhao-lab/nvh-blog): Pushed 0 commits
-- ⬆️ [YanleiZhao-lab/ai-new-hub](https://github.com/YanleiZhao-lab/ai-new-hub): Pushed 0 commits
-- ⬆️ [YanleiZhao-lab/nvh-blog](https://github.com/YanleiZhao-lab/nvh-blog): Pushed 0 commits
-- ⬆️ [YanleiZhao-lab/WeKnora](https://github.com/YanleiZhao-lab/WeKnora): Pushed 0 commits
+- ⭐ [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next): Starred the repository
+- ⭐ [hujjun/mcd-saver-strategist](https://github.com/hujjun/mcd-saver-strategist): Starred the repository
+- ⭐ [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan): Starred the repository
+- ⭐ [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html): Starred the repository
+- ⭐ [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent): Starred the repository
 <!--RECENT_ACTIVITY:end-->
 
 <div align="center">
