@@ -117,11 +117,11 @@ I am a hands-on full-stack engineer building practical tools across NVH analysis
 ## ⚡ Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-- ⬆️ [YanleiZhao-lab/nvh-blog](https://github.com/YanleiZhao-lab/nvh-blog): Pushed 0 commits
-- ⬆️ [YanleiZhao-lab/nvh-blog](https://github.com/YanleiZhao-lab/nvh-blog): Pushed 0 commits
-- ⬆️ [YanleiZhao-lab/nvh-blog](https://github.com/YanleiZhao-lab/nvh-blog): Pushed 0 commits
-- ⬆️ [YanleiZhao-lab/nvh-blog](https://github.com/YanleiZhao-lab/nvh-blog): Pushed 0 commits
-- ⬆️ [YanleiZhao-lab/nvh-blog](https://github.com/YanleiZhao-lab/nvh-blog): Pushed 0 commits
+- ⭐ [jaychempan/coding-with-beat](https://github.com/jaychempan/coding-with-beat): Starred the repository
+- ⭐ [5c0/metropolis](https://github.com/5c0/metropolis): Starred the repository
+- ⭐ [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx): Starred the repository
+- ⭐ [software-mansion/argent](https://github.com/software-mansion/argent): Starred the repository
+- ⭐ [1jehuang/jcode](https://github.com/1jehuang/jcode): Starred the repository
 <!--RECENT_ACTIVITY:end-->
 
 <div align="center">
